@@ -8,6 +8,7 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
+
 // Use environment variable for database
 mongoose.connect(process.env.MONGODB_URI, {
   useNewUrlParser: true,
